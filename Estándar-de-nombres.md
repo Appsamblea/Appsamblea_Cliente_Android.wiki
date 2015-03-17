@@ -1,6 +1,6 @@
 En esta sección explicaremos cómo nombrar clases, variables, etc.
 
-**Nombres de las clases**
+## Nombres de las clases
 Se usará el estándar UpperCamelCase. Además se utilizará un sufijo para distinguir de qué tipo es la clase. 
 Ejemplos:
 
