@@ -15,3 +15,6 @@ Ejemplos no válidos:
 * Patata_Pocha
 * Patata_pocha
 * ActivityPatataPocha 
+
+##Nombres de las variables
+Se utilizará el estilo descrito en esta página: http://source.android.com/source/code-style.html#follow-field-naming-conventions
